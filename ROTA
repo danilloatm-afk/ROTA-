@@ -1,0 +1,2 @@
+cd "C:\Users\danilo.alcantara\Downloads\rotas-compras-web"
+gh repo create danilloatm-afk/rotas-compras --public --description "Comprador anexa pedido de compra, motorista monta a rota de coleta (com conferência automática por IA)" --source=. --push
